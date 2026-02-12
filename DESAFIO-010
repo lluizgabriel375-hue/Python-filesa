@@ -1,0 +1,3 @@
+s = float(input('Qual o seu saldo? R$'))
+dol = 3.27/s
+print('Com {:.2f} reais Você pode comprar {:.2f} Doláres'.format(s,dol))

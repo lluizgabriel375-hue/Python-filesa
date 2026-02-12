@@ -1,0 +1,5 @@
+p = float(input('Qual o preço do produto? R$'))
+d=5
+pr = p-(p*d/100)
+
+print('O produto que custava {},na promoção com desconto de {}% vai custar R${}'.format(p,d,pr))
